@@ -1,0 +1,708 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7300C9F72D742C280079CB87 /* WorldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7300C9F62D742C280079CB87 /* WorldView.swift */; };
+		7300C9F92D74342B0079CB87 /* World.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7300C9F82D74342B0079CB87 /* World.swift */; };
+		7300C9FC2D7436A80079CB87 /* Character.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7300C9FB2D7436A80079CB87 /* Character.swift */; };
+		7300C9FE2DC47E390079CB87 /* LocationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7300C9FD2DC47E390079CB87 /* LocationView.swift */; };
+		732E7F302E8B274400D61A87 /* EditWorldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 732E7F2F2E8B274400D61A87 /* EditWorldView.swift */; };
+		7332B7852E8A21D30045AFF3 /* NewWorldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7332B7842E8A21D30045AFF3 /* NewWorldView.swift */; };
+		734600002D3E051B00069CD0 /* WorldBuddy.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 7346FFFE2D3E051B00069CD0 /* WorldBuddy.xcdatamodeld */; };
+		7346000C2D3E051B00069CD0 /* WorldBuddyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7346000B2D3E051B00069CD0 /* WorldBuddyTests.swift */; };
+		734600162D3E051B00069CD0 /* WorldBuddyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734600152D3E051B00069CD0 /* WorldBuddyUITests.swift */; };
+		734600182D3E051B00069CD0 /* WorldBuddyUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734600172D3E051B00069CD0 /* WorldBuddyUITestsLaunchTests.swift */; };
+		7346FFF42D3E051900069CD0 /* WorldBuddyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7346FFF32D3E051900069CD0 /* WorldBuddyApp.swift */; };
+		7346FFF62D3E051900069CD0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7346FFF52D3E051900069CD0 /* ContentView.swift */; };
+		7346FFF82D3E051B00069CD0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7346FFF72D3E051B00069CD0 /* Assets.xcassets */; };
+		7346FFFB2D3E051B00069CD0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7346FFFA2D3E051B00069CD0 /* Preview Assets.xcassets */; };
+		7346FFFD2D3E051B00069CD0 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7346FFFC2D3E051B00069CD0 /* Persistence.swift */; };
+		734F42992EDC0B5500ABE811 /* WorldListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734F42982EDC0B5500ABE811 /* WorldListView.swift */; };
+		734F429C2EDC0BD700ABE811 /* WorldFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734F429B2EDC0BD700ABE811 /* WorldFetcher.swift */; };
+		734F429E2EDC0E9300ABE811 /* StoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734F429D2EDC0E9300ABE811 /* StoryListView.swift */; };
+		734F42A02EDC0EB600ABE811 /* StoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734F429F2EDC0EB600ABE811 /* StoryView.swift */; };
+		734F42A22EDC0FA900ABE811 /* EditStoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734F42A12EDC0FA900ABE811 /* EditStoryView.swift */; };
+		734F42A42EDC126100ABE811 /* StoryFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734F42A32EDC126100ABE811 /* StoryFetcher.swift */; };
+		734F42A82EDC140000ABE811 /* NewStoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734F42A72EDC140000ABE811 /* NewStoryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		734600082D3E051B00069CD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7346FFE82D3E051900069CD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7346FFEF2D3E051900069CD0;
+			remoteInfo = WorldBuddy;
+		};
+		734600122D3E051B00069CD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7346FFE82D3E051900069CD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7346FFEF2D3E051900069CD0;
+			remoteInfo = WorldBuddy;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7300C9F62D742C280079CB87 /* WorldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldView.swift; sourceTree = "<group>"; };
+		7300C9F82D74342B0079CB87 /* World.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World.swift; sourceTree = "<group>"; };
+		7300C9FB2D7436A80079CB87 /* Character.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Character.swift; sourceTree = "<group>"; };
+		7300C9FD2DC47E390079CB87 /* LocationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationView.swift; sourceTree = "<group>"; };
+		732E7F2F2E8B274400D61A87 /* EditWorldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditWorldView.swift; sourceTree = "<group>"; };
+		7332B7842E8A21D30045AFF3 /* NewWorldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewWorldView.swift; sourceTree = "<group>"; };
+		734600012D3E051B00069CD0 /* WorldBuddy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WorldBuddy.entitlements; sourceTree = "<group>"; };
+		734600022D3E051B00069CD0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		734600072D3E051B00069CD0 /* WorldBuddyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WorldBuddyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7346000B2D3E051B00069CD0 /* WorldBuddyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldBuddyTests.swift; sourceTree = "<group>"; };
+		734600112D3E051B00069CD0 /* WorldBuddyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WorldBuddyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		734600152D3E051B00069CD0 /* WorldBuddyUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldBuddyUITests.swift; sourceTree = "<group>"; };
+		734600172D3E051B00069CD0 /* WorldBuddyUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldBuddyUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		7346FFF02D3E051900069CD0 /* WorldBuddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorldBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7346FFF32D3E051900069CD0 /* WorldBuddyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldBuddyApp.swift; sourceTree = "<group>"; };
+		7346FFF52D3E051900069CD0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7346FFF72D3E051B00069CD0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7346FFFA2D3E051B00069CD0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		7346FFFC2D3E051B00069CD0 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		7346FFFF2D3E051B00069CD0 /* WorldBuddy.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = WorldBuddy.xcdatamodel; sourceTree = "<group>"; };
+		734F42982EDC0B5500ABE811 /* WorldListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldListView.swift; sourceTree = "<group>"; };
+		734F429B2EDC0BD700ABE811 /* WorldFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldFetcher.swift; sourceTree = "<group>"; };
+		734F429D2EDC0E9300ABE811 /* StoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryListView.swift; sourceTree = "<group>"; };
+		734F429F2EDC0EB600ABE811 /* StoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryView.swift; sourceTree = "<group>"; };
+		734F42A12EDC0FA900ABE811 /* EditStoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditStoryView.swift; sourceTree = "<group>"; };
+		734F42A32EDC126100ABE811 /* StoryFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryFetcher.swift; sourceTree = "<group>"; };
+		734F42A72EDC140000ABE811 /* NewStoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewStoryView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		734600042D3E051B00069CD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7346000E2D3E051B00069CD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7346FFED2D3E051900069CD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7300C9F52D742BFC0079CB87 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				734F42A62EDC13EB00ABE811 /* World */,
+				734F42A52EDC13DF00ABE811 /* Story */,
+				7300C9FD2DC47E390079CB87 /* LocationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7300C9FA2D74365D0079CB87 /* Objects */ = {
+			isa = PBXGroup;
+			children = (
+				7300C9F82D74342B0079CB87 /* World.swift */,
+				7300C9FB2D7436A80079CB87 /* Character.swift */,
+			);
+			path = Objects;
+			sourceTree = "<group>";
+		};
+		7346000A2D3E051B00069CD0 /* WorldBuddyTests */ = {
+			isa = PBXGroup;
+			children = (
+				7346000B2D3E051B00069CD0 /* WorldBuddyTests.swift */,
+			);
+			path = WorldBuddyTests;
+			sourceTree = "<group>";
+		};
+		734600142D3E051B00069CD0 /* WorldBuddyUITests */ = {
+			isa = PBXGroup;
+			children = (
+				734600152D3E051B00069CD0 /* WorldBuddyUITests.swift */,
+				734600172D3E051B00069CD0 /* WorldBuddyUITestsLaunchTests.swift */,
+			);
+			path = WorldBuddyUITests;
+			sourceTree = "<group>";
+		};
+		7346FFE72D3E051900069CD0 = {
+			isa = PBXGroup;
+			children = (
+				7346FFF22D3E051900069CD0 /* WorldBuddy */,
+				7346000A2D3E051B00069CD0 /* WorldBuddyTests */,
+				734600142D3E051B00069CD0 /* WorldBuddyUITests */,
+				7346FFF12D3E051900069CD0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7346FFF12D3E051900069CD0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7346FFF02D3E051900069CD0 /* WorldBuddy.app */,
+				734600072D3E051B00069CD0 /* WorldBuddyTests.xctest */,
+				734600112D3E051B00069CD0 /* WorldBuddyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7346FFF22D3E051900069CD0 /* WorldBuddy */ = {
+			isa = PBXGroup;
+			children = (
+				734F429A2EDC0BA600ABE811 /* ViewModel */,
+				7300C9FA2D74365D0079CB87 /* Objects */,
+				7300C9F52D742BFC0079CB87 /* Views */,
+				7346FFF32D3E051900069CD0 /* WorldBuddyApp.swift */,
+				7346FFF52D3E051900069CD0 /* ContentView.swift */,
+				7346FFF72D3E051B00069CD0 /* Assets.xcassets */,
+				7346FFFC2D3E051B00069CD0 /* Persistence.swift */,
+				734600012D3E051B00069CD0 /* WorldBuddy.entitlements */,
+				734600022D3E051B00069CD0 /* Info.plist */,
+				7346FFFE2D3E051B00069CD0 /* WorldBuddy.xcdatamodeld */,
+				7346FFF92D3E051B00069CD0 /* Preview Content */,
+			);
+			path = WorldBuddy;
+			sourceTree = "<group>";
+		};
+		7346FFF92D3E051B00069CD0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				7346FFFA2D3E051B00069CD0 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		734F429A2EDC0BA600ABE811 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				734F429B2EDC0BD700ABE811 /* WorldFetcher.swift */,
+				734F42A32EDC126100ABE811 /* StoryFetcher.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		734F42A52EDC13DF00ABE811 /* Story */ = {
+			isa = PBXGroup;
+			children = (
+				734F429D2EDC0E9300ABE811 /* StoryListView.swift */,
+				734F429F2EDC0EB600ABE811 /* StoryView.swift */,
+				734F42A12EDC0FA900ABE811 /* EditStoryView.swift */,
+				734F42A72EDC140000ABE811 /* NewStoryView.swift */,
+			);
+			path = Story;
+			sourceTree = "<group>";
+		};
+		734F42A62EDC13EB00ABE811 /* World */ = {
+			isa = PBXGroup;
+			children = (
+				7332B7842E8A21D30045AFF3 /* NewWorldView.swift */,
+				732E7F2F2E8B274400D61A87 /* EditWorldView.swift */,
+				734F42982EDC0B5500ABE811 /* WorldListView.swift */,
+				7300C9F62D742C280079CB87 /* WorldView.swift */,
+			);
+			path = World;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		734600062D3E051B00069CD0 /* WorldBuddyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7346001E2D3E051B00069CD0 /* Build configuration list for PBXNativeTarget "WorldBuddyTests" */;
+			buildPhases = (
+				734600032D3E051B00069CD0 /* Sources */,
+				734600042D3E051B00069CD0 /* Frameworks */,
+				734600052D3E051B00069CD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				734600092D3E051B00069CD0 /* PBXTargetDependency */,
+			);
+			name = WorldBuddyTests;
+			productName = WorldBuddyTests;
+			productReference = 734600072D3E051B00069CD0 /* WorldBuddyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		734600102D3E051B00069CD0 /* WorldBuddyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 734600212D3E051B00069CD0 /* Build configuration list for PBXNativeTarget "WorldBuddyUITests" */;
+			buildPhases = (
+				7346000D2D3E051B00069CD0 /* Sources */,
+				7346000E2D3E051B00069CD0 /* Frameworks */,
+				7346000F2D3E051B00069CD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				734600132D3E051B00069CD0 /* PBXTargetDependency */,
+			);
+			name = WorldBuddyUITests;
+			productName = WorldBuddyUITests;
+			productReference = 734600112D3E051B00069CD0 /* WorldBuddyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		7346FFEF2D3E051900069CD0 /* WorldBuddy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7346001B2D3E051B00069CD0 /* Build configuration list for PBXNativeTarget "WorldBuddy" */;
+			buildPhases = (
+				7346FFEC2D3E051900069CD0 /* Sources */,
+				7346FFED2D3E051900069CD0 /* Frameworks */,
+				7346FFEE2D3E051900069CD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WorldBuddy;
+			productName = WorldBuddy;
+			productReference = 7346FFF02D3E051900069CD0 /* WorldBuddy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7346FFE82D3E051900069CD0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					734600062D3E051B00069CD0 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 7346FFEF2D3E051900069CD0;
+					};
+					734600102D3E051B00069CD0 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 7346FFEF2D3E051900069CD0;
+					};
+					7346FFEF2D3E051900069CD0 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 7346FFEB2D3E051900069CD0 /* Build configuration list for PBXProject "WorldBuddy" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7346FFE72D3E051900069CD0;
+			productRefGroup = 7346FFF12D3E051900069CD0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7346FFEF2D3E051900069CD0 /* WorldBuddy */,
+				734600062D3E051B00069CD0 /* WorldBuddyTests */,
+				734600102D3E051B00069CD0 /* WorldBuddyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		734600052D3E051B00069CD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7346000F2D3E051B00069CD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7346FFEE2D3E051900069CD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7346FFFB2D3E051B00069CD0 /* Preview Assets.xcassets in Resources */,
+				7346FFF82D3E051B00069CD0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		734600032D3E051B00069CD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7346000C2D3E051B00069CD0 /* WorldBuddyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7346000D2D3E051B00069CD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				734600182D3E051B00069CD0 /* WorldBuddyUITestsLaunchTests.swift in Sources */,
+				734600162D3E051B00069CD0 /* WorldBuddyUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7346FFEC2D3E051900069CD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				734F42A22EDC0FA900ABE811 /* EditStoryView.swift in Sources */,
+				7300C9F92D74342B0079CB87 /* World.swift in Sources */,
+				734F42992EDC0B5500ABE811 /* WorldListView.swift in Sources */,
+				734F429C2EDC0BD700ABE811 /* WorldFetcher.swift in Sources */,
+				7300C9FE2DC47E390079CB87 /* LocationView.swift in Sources */,
+				7346FFFD2D3E051B00069CD0 /* Persistence.swift in Sources */,
+				734F42A82EDC140000ABE811 /* NewStoryView.swift in Sources */,
+				7332B7852E8A21D30045AFF3 /* NewWorldView.swift in Sources */,
+				7300C9FC2D7436A80079CB87 /* Character.swift in Sources */,
+				732E7F302E8B274400D61A87 /* EditWorldView.swift in Sources */,
+				7346FFF62D3E051900069CD0 /* ContentView.swift in Sources */,
+				7300C9F72D742C280079CB87 /* WorldView.swift in Sources */,
+				734F42A02EDC0EB600ABE811 /* StoryView.swift in Sources */,
+				734F429E2EDC0E9300ABE811 /* StoryListView.swift in Sources */,
+				7346FFF42D3E051900069CD0 /* WorldBuddyApp.swift in Sources */,
+				734600002D3E051B00069CD0 /* WorldBuddy.xcdatamodeld in Sources */,
+				734F42A42EDC126100ABE811 /* StoryFetcher.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		734600092D3E051B00069CD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7346FFEF2D3E051900069CD0 /* WorldBuddy */;
+			targetProxy = 734600082D3E051B00069CD0 /* PBXContainerItemProxy */;
+		};
+		734600132D3E051B00069CD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7346FFEF2D3E051900069CD0 /* WorldBuddy */;
+			targetProxy = 734600122D3E051B00069CD0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		734600192D3E051B00069CD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7346001A2D3E051B00069CD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7346001C2D3E051B00069CD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WorldBuddy/WorldBuddy.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WorldBuddy/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorldBuddy/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Minnow.WorldBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7346001D2D3E051B00069CD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WorldBuddy/WorldBuddy.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WorldBuddy/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorldBuddy/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Minnow.WorldBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7346001F2D3E051B00069CD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Minnow.WorldBuddyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WorldBuddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WorldBuddy";
+			};
+			name = Debug;
+		};
+		734600202D3E051B00069CD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Minnow.WorldBuddyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WorldBuddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WorldBuddy";
+			};
+			name = Release;
+		};
+		734600222D3E051B00069CD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Minnow.WorldBuddyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WorldBuddy;
+			};
+			name = Debug;
+		};
+		734600232D3E051B00069CD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Minnow.WorldBuddyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WorldBuddy;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7346001B2D3E051B00069CD0 /* Build configuration list for PBXNativeTarget "WorldBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7346001C2D3E051B00069CD0 /* Debug */,
+				7346001D2D3E051B00069CD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7346001E2D3E051B00069CD0 /* Build configuration list for PBXNativeTarget "WorldBuddyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7346001F2D3E051B00069CD0 /* Debug */,
+				734600202D3E051B00069CD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		734600212D3E051B00069CD0 /* Build configuration list for PBXNativeTarget "WorldBuddyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				734600222D3E051B00069CD0 /* Debug */,
+				734600232D3E051B00069CD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7346FFEB2D3E051900069CD0 /* Build configuration list for PBXProject "WorldBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				734600192D3E051B00069CD0 /* Debug */,
+				7346001A2D3E051B00069CD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		7346FFFE2D3E051B00069CD0 /* WorldBuddy.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				7346FFFF2D3E051B00069CD0 /* WorldBuddy.xcdatamodel */,
+			);
+			currentVersion = 7346FFFF2D3E051B00069CD0 /* WorldBuddy.xcdatamodel */;
+			path = WorldBuddy.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 7346FFE82D3E051900069CD0 /* Project object */;
+}

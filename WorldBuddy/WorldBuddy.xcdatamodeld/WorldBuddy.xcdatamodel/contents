@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22222" systemVersion="23A344" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithCloudKit="YES" userDefinedModelVersionIdentifier="">
+    <entity name="Character" representedClassName="Character" syncable="YES" codeGenerationType="class">
+        <attribute name="charDesc" optional="YES" attributeType="String"/>
+        <attribute name="charName" optional="YES" attributeType="String"/>
+        <relationship name="inStory" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Story" inverseName="characterList" inverseEntity="Story"/>
+    </entity>
+    <entity name="Location" representedClassName="Location" syncable="YES" codeGenerationType="class">
+        <attribute name="locationDesc" optional="YES" attributeType="String"/>
+        <attribute name="locationName" optional="YES" attributeType="String"/>
+        <relationship name="forStory" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Story" inverseName="storyLocations" inverseEntity="Story"/>
+        <relationship name="onWorld" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="World" inverseName="locationList" inverseEntity="World"/>
+    </entity>
+    <entity name="Story" representedClassName="Story" syncable="YES" codeGenerationType="class">
+        <attribute name="logline" optional="YES" attributeType="String"/>
+        <attribute name="storyDesc" optional="YES" attributeType="String"/>
+        <attribute name="storyTitle" optional="YES" attributeType="String"/>
+        <relationship name="characterList" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Character" inverseName="inStory" inverseEntity="Character"/>
+        <relationship name="storyLocations" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Location" inverseName="forStory" inverseEntity="Location"/>
+        <relationship name="worldList" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="World" inverseName="story" inverseEntity="World"/>
+    </entity>
+    <entity name="World" representedClassName="World" syncable="YES" codeGenerationType="class">
+        <attribute name="worldDesc" optional="YES" attributeType="String"/>
+        <attribute name="worldName" optional="YES" attributeType="String"/>
+        <relationship name="locationList" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Location" inverseName="onWorld" inverseEntity="Location"/>
+        <relationship name="story" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Story" inverseName="worldList" inverseEntity="Story"/>
+    </entity>
+</model>
